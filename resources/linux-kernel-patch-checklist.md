@@ -9,6 +9,8 @@ A practical checklist our Linux team runs through before sending a patch or patc
 
 Why bother upstreaming at all? We cover the business case in [why upstreaming embedded Linux work pays off](https://mpiricsoftware.com/embedded-linux-upstreaming/).
 
+Hardening the kernel you ship? See our companion [Linux kernel hardening checklist](https://mpiricsoftware.com/linux-kernel-hardening-checklist/) – Kconfig options, boot parameters, sysctls and CI verification.
+
 ---
 
 ## 1. Base your work on the right tree

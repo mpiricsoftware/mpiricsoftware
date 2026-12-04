@@ -141,6 +141,7 @@ We work on performance-driven low-level technology.
 - 🛡️ [SecureCore – Hardened Enterprise Linux](case-studies/linux/securecore.md) — see [Kernel Security & Hardening](https://mpiricsoftware.com/kernel-security-and-hardening/)
 
 📖 Read: [Embedded Linux Upstreaming – Why It Matters for Kernel & BSP Development](https://mpiricsoftware.com/embedded-linux-upstreaming/)  
+📖 Read: [Linux Kernel Hardening Checklist – Kconfig, Boot Parameters & Sysctls](https://mpiricsoftware.com/linux-kernel-hardening-checklist/)  
 📁 More client work: [Mpiric Case Studies](https://mpiricsoftware.com/case-study/)
 
 ---
@@ -216,6 +217,7 @@ We work on performance-driven low-level technology.
 We believe in building & sharing.
 
 - 🐧 [Linux Kernel Patch Submission Checklist](resources/linux-kernel-patch-checklist.md) – what we check before sending kernel and driver patches upstream
+- 🛡️ [Linux Kernel Hardening Checklist](https://mpiricsoftware.com/linux-kernel-hardening-checklist/) – Kconfig, boot parameters, sysctls, LSMs and verified boot
 
 More AI tools • Linux utilities • SaaS components coming soon.
 
