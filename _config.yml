@@ -1,0 +1,14 @@
+title: Mpiric Software – Engineering Resources
+description: Linux kernel, embedded Linux, AI/LLM and Laravel engineering notes and case studies from Mpiric Software.
+url: https://mpiricsoftware.github.io
+baseurl: /mpiricsoftware
+theme: jekyll-theme-primer
+author: Mpiric Software
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

@@ -212,8 +212,11 @@ We work on performance-driven low-level technology.
 
 ---
 
-## 🧩 Open Source & Innovation
-We believe in building & sharing.  
+## 🧩 Open Source & Engineering Resources
+We believe in building & sharing.
+
+- 🐧 [Linux Kernel Patch Submission Checklist](resources/linux-kernel-patch-checklist.md) – what we check before sending kernel and driver patches upstream
+
 More AI tools • Linux utilities • SaaS components coming soon.
 
 ---
