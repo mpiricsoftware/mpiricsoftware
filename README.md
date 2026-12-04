@@ -216,8 +216,9 @@ We work on performance-driven low-level technology.
 ## 🧩 Open Source & Engineering Resources
 We believe in building & sharing.
 
-- 🐧 [Linux Kernel Patch Submission Checklist](resources/linux-kernel-patch-checklist.md) – what we check before sending kernel and driver patches upstream
+- 🐧 [Linux Kernel Patch Submission Checklist](https://mpiricsoftware.github.io/mpiricsoftware/resources/linux-kernel-patch-checklist.html) – what we check before sending kernel and driver patches upstream
 - 🛡️ [Linux Kernel Hardening Checklist](https://mpiricsoftware.com/linux-kernel-hardening-checklist/) – Kconfig, boot parameters, sysctls, LSMs and verified boot
+- 🗺️ [Free Architecture Diagrams (CC BY 4.0)](https://mpiricsoftware.github.io/mpiricsoftware/diagrams/) – kernel hardening, verified boot, RAG chatbot and Laravel LLM queue diagrams you can reuse with credit
 
 More AI tools • Linux utilities • SaaS components coming soon.
 
