@@ -1,5 +1,6 @@
 ---
 title: Free Software Architecture Diagrams (CC BY 4.0)
+permalink: /diagrams/
 description: Original Linux kernel hardening, verified boot, RAG chatbot and Laravel queue diagrams by Mpiric Software – free to reuse in blogs, slides and docs with credit.
 ---
 
