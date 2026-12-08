@@ -205,6 +205,9 @@ We work on performance-driven low-level technology.
 
 ## 📝 Latest Insights
 
+- 💬 [RAG Chatbot over Internal Documents: 7 Design Decisions](https://mpiricsoftware.com/rag-chatbot-architecture-checklist/)
+- 🧰 [Calling LLM APIs from Laravel Without Melting Your Queue](https://mpiricsoftware.com/laravel-llm-api-queue/)
+- 🛡️ [Linux Kernel Hardening Checklist](https://mpiricsoftware.com/linux-kernel-hardening-checklist/)
 - 🤖 [Conversational AI Development Services: Cost, Process & Benefits](https://mpiricsoftware.com/conversational-ai-development-services/)
 - 📱 [Custom Mobile App Development Company in USA: Choose the Right Partner](https://mpiricsoftware.com/custom-mobile-app-development-company-usa/)
 - 🐧 [Embedded Linux Upstreaming: Why It Matters for Linux Kernel and BSP Development](https://mpiricsoftware.com/embedded-linux-upstreaming/)

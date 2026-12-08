@@ -34,7 +34,7 @@ Structure-aware ingestion, hybrid retrieval with permission filtering, reranking
 
 ![RAG chatbot reference architecture diagram](rag-chatbot-architecture.png)
 
-[SVG](rag-chatbot-architecture.svg) · [PNG](rag-chatbot-architecture.png) · Related: [Conversational AI & chatbot development](https://mpiricsoftware.com/conversational-ai-chatbot-development/) · [Custom LLM development](https://mpiricsoftware.com/custom-llm-development/)
+[SVG](rag-chatbot-architecture.svg) · [PNG](rag-chatbot-architecture.png) · Explained in: [RAG Chatbot: 7 Design Decisions](https://mpiricsoftware.com/rag-chatbot-architecture-checklist/) · Related: [Conversational AI & chatbot development](https://mpiricsoftware.com/conversational-ai-chatbot-development/) · [Custom LLM development](https://mpiricsoftware.com/custom-llm-development/)
 
 ## Calling LLM APIs from Laravel – Queue Pattern
 
@@ -42,7 +42,7 @@ Dedicated queue, `RateLimited` and `ThrottlesExceptions` job middleware, HTTP ti
 
 ![Laravel LLM queue pattern diagram](laravel-llm-queue-flow.png)
 
-[SVG](laravel-llm-queue-flow.svg) · [PNG](laravel-llm-queue-flow.png) · Related: [Laravel development](https://mpiricsoftware.com/laravel-development-company/)
+[SVG](laravel-llm-queue-flow.svg) · [PNG](laravel-llm-queue-flow.png) · Explained in: [Calling LLM APIs from Laravel](https://mpiricsoftware.com/laravel-llm-api-queue/) · Related: [Laravel development](https://mpiricsoftware.com/laravel-development-company/)
 
 ---
 
